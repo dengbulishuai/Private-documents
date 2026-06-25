@@ -12,3 +12,4 @@ rules:
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 AI # Gemini
 # - DOMAIN-SUFFIX,google.com,🛩 特殊网站
   - DOMAIN-SUFFIX,wikipedia.org,🇹🇼 台湾节点
+  - DOMAIN-SUFFIX,claude.ai,澳大利亚|AU|01
