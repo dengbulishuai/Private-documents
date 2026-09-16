@@ -6,6 +6,8 @@ name: AI_and_Special_Routing
 
 rules:
   - DOMAIN-SUFFIX,cp4.cloudflare.com,🤖 AI # AppleAI
+  - DOMAIN-SUFFIX,*.smoot.apple.com,🤖 AI # AppleAI
+  - DOMAIN-SUFFIX,guzzoni.apple.com,🤖 AI # AppleAI
   - DOMAIN-SUFFIX,apple-relay.fastly-edge.com,🤖 AI
   - DOMAIN-SUFFIX,apple-relay.cloudflare.com,🤖 AI
   - DOMAIN-SUFFIX,apple-relay.apple.com,🤖 AI
