@@ -11,8 +11,8 @@ rules:
   - DOMAIN-SUFFIX,apple-relay.fastly-edge.com,🤖 AI
   - DOMAIN-SUFFIX,apple-relay.cloudflare.com,🤖 AI
   - DOMAIN-SUFFIX,apple-relay.apple.com,🤖 AI
-  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 AI # Gemini
+#  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 AI # Gemini
 # - DOMAIN-SUFFIX,google.com,🛩 特殊网站
-  - DOMAIN-SUFFIX,wikipedia.org,🇹🇼 台湾节点
-  - DOMAIN-SUFFIX,claude.ai,🇦🇺 澳大利亚节点
-  - DOMAIN-SUFFIX,anthropic.com,🇦🇺 澳大利亚节点
+#  - DOMAIN-SUFFIX,wikipedia.org,🇹🇼 台湾节点
+#  - DOMAIN-SUFFIX,claude.ai,🇦🇺 澳大利亚节点
+# - DOMAIN-SUFFIX,anthropic.com,🇦🇺 澳大利亚节点
