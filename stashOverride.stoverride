@@ -12,6 +12,7 @@ rules:
   - DOMAIN-SUFFIX,apple-relay.cloudflare.com,🤖 AI
   - DOMAIN-SUFFIX,apple-relay.apple.com,🤖 AI
   - DOMAIN-SUFFIX,api-siri-prod.apple.com,🤖 AI
+  - DOMAIN-SUFFIX,edge-191.hkhkg2.icloud-content.com,🤖 AI
 #  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 AI # Gemini
 # - DOMAIN-SUFFIX,google.com,🛩 特殊网站
 #  - DOMAIN-SUFFIX,wikipedia.org,🇹🇼 台湾节点
