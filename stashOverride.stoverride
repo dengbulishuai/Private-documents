@@ -1,19 +1,22 @@
-# Stash Override - Routing Rules Add-on
-# 用途：新增分流规则（追加到 rules）
-# 注意：策略组名必须与你 Stash 里实际存在的一致（如：🤖 AI、🛩 特殊网站）
-
-name: AI_and_Special_Routing
+name: Apple AI (Siri & PCC) 分流
+desc: 补全 Siri AI、Private Cloud Compute 鉴权及 OHTTP 隐私中继分流规则
 
 rules:
-  - DOMAIN-SUFFIX,cp4.cloudflare.com,🤖 AI # AppleAI
-  - DOMAIN-SUFFIX,guzzoni.smoot.apple.com,🤖 AI # AppleAI
-  - DOMAIN-SUFFIX,guzzoni.apple.com,🤖 AI # AppleAI
-  - DOMAIN-SUFFIX,apple-relay.fastly-edge.com,🤖 AI
-  - DOMAIN-SUFFIX,apple-relay.cloudflare.com,🤖 AI
-  - DOMAIN-SUFFIX,apple-relay.apple.com,🤖 AI
+  # Siri 核心与 AI 接口
   - DOMAIN-SUFFIX,api-siri-prod.apple.com,🤖 AI
-#  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 AI # Gemini
-# - DOMAIN-SUFFIX,google.com,🛩 特殊网站
-#  - DOMAIN-SUFFIX,wikipedia.org,🇹🇼 台湾节点
-#  - DOMAIN-SUFFIX,claude.ai,🇦🇺 澳大利亚节点
-# - DOMAIN-SUFFIX,anthropic.com,🇦🇺 澳大利亚节点
+  - DOMAIN-SUFFIX,guzzoni.apple.com,🤖 AI
+  - DOMAIN-SUFFIX,smoot.apple.com,🤖 AI
+
+  # Apple Private Cloud Compute (PCC) 盲签名鉴权
+  - DOMAIN-SUFFIX,issuer.apple.com,🤖 AI
+
+  # OHTTP 隐私中继与底层隧道
+  - DOMAIN-SUFFIX,apple-relay.apple.com,🤖 AI
+  - DOMAIN-SUFFIX,apple-relay.cloudflare.com,🤖 AI
+  - DOMAIN-SUFFIX,apple-relay.fastly-edge.com,🤖 AI
+  - DOMAIN-SUFFIX,cp4.cloudflare.com,🤖 AI
+  - DOMAIN,mask-api.icloud.com,🤖 AI
+  - DOMAIN,mask-h2.icloud.com,🤖 AI
+  - DOMAIN,mask.apple-dns.net,🤖 AI
+  - DOMAIN,mask-api.fe.apple-dns.net,🤖 AI
+
